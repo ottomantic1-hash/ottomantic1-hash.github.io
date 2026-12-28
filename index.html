@@ -2,19 +2,96 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>우아장 | 춘천 맨즈헤어 </title>
-  <style>
-    body { margin: 0; display: grid; place-items: center; min-height: 100svh; background: #f6f5ee; color: #183c34; font-family: system-ui, sans-serif; }
-    main { padding: 8vw; }
-    p { font: 1rem monospace; color: #256954; }
-    h1 { font-size: clamp(2rem, 6vw, 5rem); letter-spacing: -.06em; line-height: 1.25; }
-  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>우아장 | 춘천 맨즈헤어</title>
+  <meta name="description" content="춘천 석사동 우아장의 남자 커트, 다운펌, 디자인펌 시술 사진을 확인하세요. 하루 다섯 분을 1:1로 상담합니다.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
+  <header>
+    <strong>춘천 맨즈헤어</strong>
+    <a href="#visit">예약하기 ↘</a>
+  </header>
   <main>
-    <p>ottomantic1-hash.github.io</p>
-    <h1>WOOAJANG<br>춘천 맨즈헤어</h1>
+    <section class="hero">
+      <h1>WOOAJANG</h1>
+      <p lang="en">From the Unseen</p>
+      <a href="#archive">시술 사진 보기 ↓</a>
+    </section>
+    <section id="archive">
+      <nav aria-label="시술 종류">
+        <h2>STYLE ARCHIVE</h2>
+        <button aria-pressed="true">전체</button>
+        <button aria-pressed="false">커트</button>
+        <button aria-pressed="false">다운펌</button>
+        <button aria-pressed="false">디자인펌</button>
+      </nav>
+      <div class="gallery">
+        <button data-tags="다운펌 디자인펌" aria-haspopup="dialog">
+          <span><img src="images/13.jpg" alt="뿌리를 들어 올린 앞머리와 다운펌으로 정돈한 옆선"></span>
+          <b>가르마펌</b>
+        </button>
+        <button data-tags="다운펌 디자인펌" aria-haspopup="dialog">
+          <span><img src="images/21.jpg" alt="둥글게 볼륨을 살린 윗머리와 귀 위로 차분하게 정리한 옆선"></span>
+          <b>아이롱펌·다운펌</b>
+        </button>
+        <button data-tags="디자인펌" aria-haspopup="dialog">
+          <span><img src="images/37.jpg" alt="목덜미까지 층을 따라 뻗는 긴 웨이브"></span>
+          <b>웨이브펌</b>
+        </button>
+        <button data-tags="커트 다운펌" aria-haspopup="dialog">
+          <span><img src="images/04.jpg" alt="뒤에서 본 무게감과 귀 주변의 짧은 선"></span>
+          <b>댄디컷·다운펌</b>
+        </button>
+        <button data-tags="커트" aria-haspopup="dialog">
+          <span><img src="images/03.jpg" alt="뒤통수의 볼륨에서 짧은 목선까지 이어지는 댄디컷"></span>
+          <b>댄디컷</b>
+        </button>
+        <button data-tags="디자인펌" aria-haspopup="dialog">
+          <span><img src="images/40.jpg" alt="귀 뒤로 넘긴 앞머리와 바깥으로 휘는 긴 뒷머리"></span>
+          <b>디자인펌</b>
+        </button>
+        <button data-tags="디자인펌" aria-haspopup="dialog">
+          <span><img src="images/09.jpg" alt="이마부터 귀까지 촘촘한 컬이 이어지는 히피펌"></span>
+          <b>히피펌</b>
+        </button>
+        <button data-tags="디자인펌 다운펌" aria-haspopup="dialog">
+          <span><img src="images/10.jpg" alt="눈썹 쪽으로 휘는 앞머리와 귀를 드러낸 옆선"></span>
+          <b>아이롱펌</b>
+        </button>
+        <button data-tags="다운펌" aria-haspopup="dialog">
+          <span><img src="images/00.jpg" alt="이마를 드러낸 앞머리와 귀 위로 짧게 붙는 옆선"></span>
+          <b>다운펌</b>
+        </button>
+        <button data-tags="디자인펌" aria-haspopup="dialog">
+          <span><img src="images/14.jpg" alt="뒤로 넘긴 한쪽과 이마 위로 한 가닥 떨어지는 반대쪽"></span>
+          <b>가일펌</b>
+        </button>
+        <button data-tags="커트 다운펌 디자인펌" aria-haspopup="dialog">
+          <span><img src="images/47.jpg" alt="관자놀이 쪽으로 길게 흐르는 앞머리와 드러난 귀"></span>
+          <b>가르마펌</b>
+        </button>
+        <button data-tags="커트 다운펌" aria-haspopup="dialog">
+          <span><img src="images/02.jpg" alt="선글라스 위로 내려오는 둥근 댄디컷"></span>
+          <b>디자인커트</b>
+        </button>
+      </div>
+    </section>
   </main>
+  <footer id="visit">
+    <h2>VISIT</h2>
+    <div>우아장 · 춘천 석사동 스무숲1길 60 1층<br>하루 다섯 분, 1:1 상담</div>
+    <a href="https://search.naver.com/search.naver?query=춘천+우아장">네이버에서 예약 찾기 ↗</a>
+    <a href="https://map.naver.com/p/entry/place/1554421271">지도 ↗</a>
+    <a href="https://www.instagram.com/wooajangfromelegant/">Instagram ↗</a>
+  </footer>
+  <dialog aria-labelledby="style-name">
+    <form method="dialog"><button>닫기 ×</button></form>
+    <img alt="">
+    <h2 id="style-name"></h2>
+    <p></p>
+    <a href="https://search.naver.com/search.naver?query=춘천+우아장">네이버에서 예약 찾기 ↗</a>
+  </dialog>
 </body>
 </html>

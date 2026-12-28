@@ -1,0 +1,46 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f8f6f1; color:#101519; font:600 16px/1.5 system-ui; word-break:keep-all }
+button,a { font:inherit; color:inherit; cursor:pointer }
+button { background:none; padding:0; border:none }
+a { text-underline-offset:6px }
+header,footer,nav { display:flex; align-items:center; gap:3vw }
+header { background:#0c1f2b; color:white; padding:1vw 4%; justify-content:space-between }
+strong { color:#f3ff54; font-size:clamp(20px,2.5vw,44px); font-weight:900 }
+.hero { background:#10202c url(images/cover.jpg) center 53% / cover; padding:3.5vw 5%; color:white; overflow:hidden }
+h1,h2,.hero p { font-family:Impact,'Arial Narrow',sans-serif; line-height:1.05; margin:0; letter-spacing:-.03em }
+h1 { font-size:14vw; transform:scaleX(.67); transform-origin:left; font-weight:900 }
+.hero p { font-size:3vw; margin-bottom:2.5vw }
+.hero a,header a { font-size:clamp(16px,1.7vw,32px) }
+#archive { padding:0 3.3% 5% }
+nav { padding:2.5vw 0 }
+nav:after { content:''; flex:1; height:1px; background:currentColor }
+h2 { font-size:4.5vw }
+nav button { font-size:clamp(16px,1.7vw,30px); padding:9px 0; border-bottom:3px solid transparent }
+nav [aria-pressed=true] { border-color:currentColor }
+.gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:2.5vw 1.3vw }
+.gallery span { display:block; aspect-ratio:1.03; position:relative; overflow:hidden }
+.gallery img { position:absolute; width:152%; left:-26%; top:-23%; filter:saturate(.65) contrast(.95) }
+img[src$="/00.jpg"] { top:-19% }
+img[src$="/47.jpg"] { top:-21% }
+img[src$="/02.jpg"] { width:194%; left:-47%; top:-39% }
+b { display:flex; justify-content:space-between; margin-top:8px; font-size:clamp(14px,1.45vw,24px) }
+b:after { content:'↗' }
+footer,dialog a { background:#effe59; padding:3vw; justify-content:space-between }
+dialog { border:0; padding:20px; width:min(420px,92vw); background:#fff }
+dialog::backdrop { background:#07121bcc }
+form { text-align:right; padding-bottom:12px }
+dialog img { width:100%; max-height:48vh; object-fit:contain }
+dialog h2 { font:700 24px system-ui; margin-top:10px }
+dialog a { display:block; padding:14px }
+@media(max-width:700px) {
+  header { padding:14px 4% }
+  .hero { background-position:71% center; padding:13vw 4% }
+  h1 { font-size:15vw }
+  .hero p { font-size:5vw; margin-bottom:10vw }
+  .gallery { grid-template-columns:repeat(2,1fr); gap:22px 10px }
+  nav,footer { flex-wrap:wrap; justify-content:space-between; padding:24px 0 16px; gap:8px }
+  nav:after { display:none }
+  h2 { width:100%; font-size:36px }
+  footer { padding:24px 4%; font-size:14px; gap:18px }
+  footer div { width:100% }
+}
