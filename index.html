@@ -3,86 +3,136 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>우아장 | 춘천 맨즈헤어</title>
-  <meta name="description" content="춘천 석사동 우아장의 남자 커트, 다운펌, 디자인펌 시술 사진을 확인하세요. 하루 다섯 분을 1:1로 상담합니다.">
+  <title>우아장 맨즈헤어 | 춘천 남자 미용실 · 석사동 커트와 디자인펌</title>
+  <meta name="description" content="춘천 석사동 미용실 우아장에서 남자 커트와 펌 스타일을 비교하고 네이버로 예약하세요. 댄디컷, 가르마펌, 옆머리 다운펌 등 실제 시술 사진을 확인할 수 있습니다. 하루 다섯 분을 1:1로 상담합니다.">
   <link rel="stylesheet" href="style.css">
   <script defer src="script.js"></script>
 </head>
 <body>
   <header>
-    <strong>춘천 맨즈헤어</strong>
-    <a href="#visit">예약하기 ↘</a>
+    <strong>우아장<span>　/　춘천 맨즈헤어</span></strong>
+    <a href="#archive">시술 사진 보기 ↓</a>
+    <a href="#visit">오시는 길 ↘</a>
   </header>
   <main>
     <section class="hero">
       <h1>WOOAJANG</h1>
-      <p lang="en">From the Unseen</p>
-      <a href="#archive">시술 사진 보기 ↓</a>
+      <p>하루 다섯 분, 1:1 상담<br>평소 손질하는 방법에 맞춰 디자인합니다.</p>
+      <div class="hero-actions">
+        <a class="book" href="https://m.booking.naver.com/booking/13/bizes/1276733/items/6336405?theme=place&amp;tab=details&amp;lang=ko" target="_blank" rel="noopener">네이버 예약하기 ↗</a>
+        <a class="talk" href="https://talk.naver.com/w5iuq0" target="_blank" rel="noopener">네이버 톡톡 상담 ↗</a>
+      </div>
     </section>
     <section id="archive">
       <nav aria-label="시술 종류">
-        <h2>STYLE ARCHIVE</h2>
+        <h2>STYLES</h2>
         <button aria-pressed="true">전체</button>
         <button aria-pressed="false">커트</button>
-        <button aria-pressed="false">다운펌</button>
         <button aria-pressed="false">디자인펌</button>
       </nav>
+      <div class="keywords" role="group" aria-label="스타일 해시태그">
+        <div id="tag-list">
+          <button data-key="다운펌" aria-pressed="false">#춘천다운펌</button>
+          <button data-key="가르마" aria-pressed="false">#남자가르마펌</button>
+          <button data-key="댄디" aria-pressed="false">#남자댄디컷</button>
+          <button data-key="아이롱" aria-pressed="false">#남자아이롱펌</button>
+          <button data-key="가일" aria-pressed="false">#남자가일펌</button>
+          <button data-key="히피" aria-pressed="false">#남자히피펌</button>
+          <button data-key="웨이브" aria-pressed="false">#남자웨이브펌</button>
+          <button data-key="긴머리" aria-pressed="false">#남자긴머리펌</button>
+          <button data-key="짧은머리" aria-pressed="false">#남자짧은머리</button>
+          <button data-key="댄디다운" aria-pressed="false">#댄디컷다운펌</button>
+          <button data-key="디자인펌" aria-pressed="false">#춘천남자펌</button>
+          <button data-key="커트" aria-pressed="false">#남자커트스타일</button>
+        </div>
+        <button class="expand" aria-controls="tag-list" aria-expanded="false" hidden>더보기 ＋</button>
+        <span role="status" class="result"></span>
+      </div>
       <div class="gallery">
-        <button data-tags="다운펌 디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="가르마 다운펌" aria-haspopup="dialog">
           <span><img src="images/13.jpg" alt="뿌리를 들어 올린 앞머리와 다운펌으로 정돈한 옆선"></span>
           <b>가르마펌</b>
         </button>
-        <button data-tags="다운펌 디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="아이롱 다운펌" aria-haspopup="dialog">
           <span><img src="images/21.jpg" alt="둥글게 볼륨을 살린 윗머리와 귀 위로 차분하게 정리한 옆선"></span>
           <b>아이롱펌·다운펌</b>
         </button>
-        <button data-tags="디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="웨이브 긴머리" aria-haspopup="dialog">
           <span><img src="images/37.jpg" alt="목덜미까지 층을 따라 뻗는 긴 웨이브"></span>
           <b>웨이브펌</b>
         </button>
-        <button data-tags="커트 다운펌" aria-haspopup="dialog">
+        <button data-tags="커트 디자인펌" data-keywords="댄디 다운펌 댄디다운" aria-haspopup="dialog">
           <span><img src="images/04.jpg" alt="뒤에서 본 무게감과 귀 주변의 짧은 선"></span>
           <b>댄디컷·다운펌</b>
         </button>
-        <button data-tags="커트" aria-haspopup="dialog">
+        <button data-tags="커트" data-keywords="댄디 짧은머리" aria-haspopup="dialog">
           <span><img src="images/03.jpg" alt="뒤통수의 볼륨에서 짧은 목선까지 이어지는 댄디컷"></span>
           <b>댄디컷</b>
         </button>
-        <button data-tags="디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="긴머리" aria-haspopup="dialog">
           <span><img src="images/40.jpg" alt="귀 뒤로 넘긴 앞머리와 바깥으로 휘는 긴 뒷머리"></span>
           <b>디자인펌</b>
         </button>
-        <button data-tags="디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="히피" aria-haspopup="dialog">
           <span><img src="images/09.jpg" alt="이마부터 귀까지 촘촘한 컬이 이어지는 히피펌"></span>
           <b>히피펌</b>
         </button>
-        <button data-tags="디자인펌 다운펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="아이롱 다운펌" aria-haspopup="dialog">
           <span><img src="images/10.jpg" alt="눈썹 쪽으로 휘는 앞머리와 귀를 드러낸 옆선"></span>
           <b>아이롱펌</b>
         </button>
-        <button data-tags="다운펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="다운펌 짧은머리" aria-haspopup="dialog">
           <span><img src="images/00.jpg" alt="이마를 드러낸 앞머리와 귀 위로 짧게 붙는 옆선"></span>
           <b>다운펌</b>
         </button>
-        <button data-tags="디자인펌" aria-haspopup="dialog">
+        <button data-tags="디자인펌" data-keywords="가일" aria-haspopup="dialog">
           <span><img src="images/14.jpg" alt="뒤로 넘긴 한쪽과 이마 위로 한 가닥 떨어지는 반대쪽"></span>
           <b>가일펌</b>
         </button>
-        <button data-tags="커트 다운펌 디자인펌" aria-haspopup="dialog">
+        <button data-tags="커트 디자인펌" data-keywords="가르마 다운펌" aria-haspopup="dialog">
           <span><img src="images/47.jpg" alt="관자놀이 쪽으로 길게 흐르는 앞머리와 드러난 귀"></span>
           <b>가르마펌</b>
         </button>
-        <button data-tags="커트 다운펌" aria-haspopup="dialog">
+        <button data-tags="커트 디자인펌" data-keywords="다운펌 댄디 댄디다운" aria-haspopup="dialog">
           <span><img src="images/02.jpg" alt="선글라스 위로 내려오는 둥근 댄디컷"></span>
           <b>디자인커트</b>
         </button>
       </div>
     </section>
+    <section class="guide">
+      <h2>첫 방문 안내</h2>
+      <details open><summary>어떤 시술을 예약할까요?</summary>길이와 라인만 다듬으려면 커트를 선택해 주세요. 컬이나 볼륨을 더하고 싶거나 뜨는 옆머리를 다운펌으로 누르고 싶다면 디자인펌으로 예약해 주세요.</details>
+      <details><summary>가격과 예약 가능한 시간은 어디서 보나요?</summary>네이버 예약 화면에서 원하는 시술과 날짜를 선택해 주세요.</details>
+      <details><summary>상담 전에 무엇을 준비하면 좋을까요?</summary>마음에 드는 사진을 저장해 오세요. 아침에 손질하는 시간과 자주 쓰는 제품도 알려주시면 스타일을 정하는 데 도움이 됩니다.</details>
+    </section>
+    <section class="guide trips" aria-labelledby="trip-title">
+      <h2 id="trip-title">춘천에서 보내는 하루</h2>
+      <p>우아장은 춘천 석사동 스무숲1길 60, 1층에 있어요. 각 시청·군청에서 매장까지의 경로를 구글 지도에서 확인하세요.</p>
+      <div class="routes">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=홍천군청&amp;destination=37.8486773,127.7518617&amp;travelmode=driving" target="_blank" rel="noopener">홍천 출발 ↗</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=양구군청&amp;destination=37.8486773,127.7518617&amp;travelmode=driving" target="_blank" rel="noopener">양구 출발 ↗</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=화천군청&amp;destination=37.8486773,127.7518617&amp;travelmode=driving" target="_blank" rel="noopener">화천 출발 ↗</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=속초시청&amp;destination=37.8486773,127.7518617&amp;travelmode=driving" target="_blank" rel="noopener">속초 출발 ↗</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;origin=가평군청&amp;destination=37.8486773,127.7518617&amp;travelmode=driving" target="_blank" rel="noopener">가평 출발 ↗</a>
+      </div>
+      <details>
+        <summary>춘천 드라이브 코스 · 석사동에서 구봉산까지</summary>
+        <p>오후에 머리를 다듬고 춘천 외곽도로를 따라 구봉산 카페거리로 올라가 보세요. 해 질 무렵 도착하면 창가에서 시내에 불이 켜지는 모습을 볼 수 있어요.</p>
+        <a href="https://www.chuncheon.go.kr/tour/destination/all-tour/detail/?tourId=186">춘천시 구봉산 카페거리 안내 ↗</a>
+      </details>
+      <details>
+        <summary>춘천 가볼 만한 곳 · 공지천 산책</summary>
+        <p>예약 전에 여유가 있다면 공지천 조각공원에서 산책을 시작해 보세요. 잔디밭을 따라 조각 작품을 둘러보고 공지천 물가로 걸어 나가기 좋아요.</p>
+        <a href="https://access.visitkorea.or.kr/ms/detail.do?cotId=3df60531-4739-4156-92ec-89cc29ce09c4">한국관광공사 공지천 조각공원 안내 ↗</a>
+      </details>
+    </section>
   </main>
+  <aside class="dock" hidden><a class="talk" href="https://talk.naver.com/w5iuq0" target="_blank" rel="noopener">네이버 톡톡 상담 ↗</a> <a class="book" href="https://m.booking.naver.com/booking/13/bizes/1276733/items/6336405?theme=place&amp;tab=details&amp;lang=ko" target="_blank" rel="noopener">네이버에서 예약하기 ↗</a></aside>
   <footer id="visit">
     <h2>VISIT</h2>
     <div>우아장 · 춘천 석사동 스무숲1길 60 1층<br>하루 다섯 분, 1:1 상담</div>
-    <a href="https://search.naver.com/search.naver?query=춘천+우아장">네이버에서 예약 찾기 ↗</a>
+    <a class="book" href="https://m.booking.naver.com/booking/13/bizes/1276733/items/6336405?theme=place&amp;tab=details&amp;lang=ko" target="_blank" rel="noopener">네이버에서 예약하기 ↗</a>
+    <a class="talk" href="https://talk.naver.com/w5iuq0" target="_blank" rel="noopener">네이버 톡톡 상담 ↗</a>
     <a href="https://map.naver.com/p/entry/place/1554421271">지도 ↗</a>
     <a href="https://www.instagram.com/wooajangfromelegant/">Instagram ↗</a>
   </footer>
@@ -91,7 +141,9 @@
     <img alt="">
     <h2 id="style-name"></h2>
     <p></p>
-    <a href="https://search.naver.com/search.naver?query=춘천+우아장">네이버에서 예약 찾기 ↗</a>
+    <div class="tip"></div>
+    <div class="consult"><a class="save" download>사진 저장 ↓</a><a class="talk" href="https://talk.naver.com/w5iuq0" target="_blank" rel="noopener">네이버 톡톡 상담 ↗</a></div>
+    <a class="book" href="https://m.booking.naver.com/booking/13/bizes/1276733/items/6336405?theme=place&amp;tab=details&amp;lang=ko" target="_blank" rel="noopener">네이버에서 예약하기 ↗</a>
   </dialog>
 </body>
 </html>
